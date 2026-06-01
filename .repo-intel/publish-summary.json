@@ -1,0 +1,18 @@
+﻿{
+    "schemaVersion":  "repo-map-artifact-branch/v1",
+    "repo":  "sriharshaguthikonda/My_ZMK_adafruit_boardsource_5x12-amcropad",
+    "generatedAt":  "2026-06-01T06:05:39.5132194Z",
+    "source":  "Repo_maps GitHub footprint publish runner",
+    "publishBranch":  "repo-intel-artifacts",
+    "mapCount":  1,
+    "totalBytes":  13853,
+    "maps":  [
+                 {
+                     "name":  "master",
+                     "ref":  "refs/remotes/origin/master",
+                     "commit":  "09bed9e65cfb943df11078e5a469458d7afb59f9",
+                     "path":  ".repo-intel/branches/remote-origin/master__09bed9e65cfb/repo-map-full.json",
+                     "bytes":  10659
+                 }
+             ]
+}
